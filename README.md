@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/itsonlyhesh/Leet_code/tree/master/1267-count-servers-that-communicate) |
 | [1882-process-tasks-using-servers](https://github.com/itsonlyhesh/Leet_code/tree/master/1882-process-tasks-using-servers) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/itsonlyhesh/Leet_code/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2301-match-substring-after-replacement](https://github.com/itsonlyhesh/Leet_code/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/itsonlyhesh/Leet_code/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/itsonlyhesh/Leet_code/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/itsonlyhesh/Leet_code/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/itsonlyhesh/Leet_code/tree/master/1096-brace-expansion-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/itsonlyhesh/Leet_code/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [2301-match-substring-after-replacement](https://github.com/itsonlyhesh/Leet_code/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/itsonlyhesh/Leet_code/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/itsonlyhesh/Leet_code/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3548-equal-sum-grid-partition-ii](https://github.com/itsonlyhesh/Leet_code/tree/master/3548-equal-sum-grid-partition-ii) |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/itsonlyhesh/Leet_code/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1927-sum-game](https://github.com/itsonlyhesh/Leet_code/tree/master/1927-sum-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/itsonlyhesh/Leet_code/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/itsonlyhesh/Leet_code/tree/master/2301-match-substring-after-replacement) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/itsonlyhesh/Leet_code/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/itsonlyhesh/Leet_code/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/itsonlyhesh/Leet_code/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -258,4 +261,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/itsonlyhesh/Leet_code/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/itsonlyhesh/Leet_code/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
