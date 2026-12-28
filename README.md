@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/itsonlyhesh/Leet_code/tree/master/3731-find-missing-elements) |
 | [3875-construct-uniform-parity-array-i](https://github.com/itsonlyhesh/Leet_code/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/itsonlyhesh/Leet_code/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/itsonlyhesh/Leet_code/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1140-stone-game-ii](https://github.com/itsonlyhesh/Leet_code/tree/master/1140-stone-game-ii) |
 | [3548-equal-sum-grid-partition-ii](https://github.com/itsonlyhesh/Leet_code/tree/master/3548-equal-sum-grid-partition-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/itsonlyhesh/Leet_code/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Game Theory
 |  |
 | ------- |
