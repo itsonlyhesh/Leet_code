@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1140-stone-game-ii](https://github.com/itsonlyhesh/Leet_code/tree/master/1140-stone-game-ii) |
 | [1267-count-servers-that-communicate](https://github.com/itsonlyhesh/Leet_code/tree/master/1267-count-servers-that-communicate) |
 | [1882-process-tasks-using-servers](https://github.com/itsonlyhesh/Leet_code/tree/master/1882-process-tasks-using-servers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/itsonlyhesh/Leet_code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/itsonlyhesh/Leet_code/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2301-match-substring-after-replacement](https://github.com/itsonlyhesh/Leet_code/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/itsonlyhesh/Leet_code/tree/master/2747-count-zero-request-servers) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/itsonlyhesh/Leet_code/tree/master/1096-brace-expansion-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/itsonlyhesh/Leet_code/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/itsonlyhesh/Leet_code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/itsonlyhesh/Leet_code/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/itsonlyhesh/Leet_code/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/itsonlyhesh/Leet_code/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/itsonlyhesh/Leet_code/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/itsonlyhesh/Leet_code/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1927-sum-game](https://github.com/itsonlyhesh/Leet_code/tree/master/1927-sum-game) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/itsonlyhesh/Leet_code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/itsonlyhesh/Leet_code/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/itsonlyhesh/Leet_code/tree/master/2301-match-substring-after-replacement) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/itsonlyhesh/Leet_code/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -209,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/itsonlyhesh/Leet_code/tree/master/1267-count-servers-that-communicate) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/itsonlyhesh/Leet_code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/itsonlyhesh/Leet_code/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Stack
 |  |
